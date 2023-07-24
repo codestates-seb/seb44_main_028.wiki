@@ -1,1 +1,1 @@
-## Minutes Of Meeting
+# [🗓️ 회의록 보러가기](https://github.com/orgs/codestates-seb/projects/876/views/1?layout=board)
