@@ -40,7 +40,7 @@
 ### **최민환**
 - Role: Team : Deputy Team Leader
 - Position : Back-End
-- Stack : 
+- Stack : Java, Spring Boot, Spring data JPA, MySQL, OAuth, JUnit, Mockito, AWS, WebSocket
 - Works : 서버배포, 이미지 관리 환경 구축, 좌표 주소 변환, 찜하기 기능, 채팅 기능
 
 
@@ -51,7 +51,7 @@
 ### **김아영**
 - Role: Team : Team Member
 - Position : Back-End
-- Stack : 
+- Stack : Java, Spring Boot, Spring data JPA, MySQL, OAuth, JUnit, Mockito, AWS
 - Works : 소셜 로그인, 회원정보 CRUD, 메인페이지 상품조회, 검색 및 정렬
 
 
@@ -62,6 +62,6 @@
 ### **이명규**
 - Role: Team : Team Member
 - Position : Back-End
-- Stack : 
+- Stack : Java, Spring Boot, Spring data JPA, MySQL, OAuth, JUnit, Mockito, AWS, Redis
 - Works : 이메일 알림, 예약 관리, 상품 관리, 상품 카테고리별 정렬 및 관리, 카테고리 및 상품 이미지 관리
 
